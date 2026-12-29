@@ -23,8 +23,8 @@ export default function Retina({ name }) {
           or click.
         </p>
         <div className="switch" role="group" aria-label="View">
-          <button type="button" data-mode="light" aria-pressed={mode === "light"} onClick={() => pick("light")}>Light in</button>
-          <button type="button" data-mode="retina" aria-pressed={mode === "retina"} onClick={() => pick("retina")}>Signal out</button>
+          <button type="button" data-mode="light" aria-pressed={mode === "light"} onClick={() => pick("light")}>What’s there</button>
+          <button type="button" data-mode="retina" aria-pressed={mode === "retina"} onClick={() => pick("retina")}>What your retina sees</button>
         </div>
       </div>
     </div>
