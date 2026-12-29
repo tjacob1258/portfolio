@@ -13,10 +13,12 @@ export const me = {
   resume: "", // put resume.pdf in /public, then write "/resume.pdf"
 };
 
+// symbol: a line drawing from app/Symbol.jsx
 // Optional on any project: motion ("rise" or "color"), part, tools, play (a page to try it), link, linkText, image (a file in /public), imageAlt
 export const projects = [
   {
     title: "Synthetic Mind",
+    symbol: "neuron",
     status: "Open source",
     text: "An explorable 3D simulation of pattern recognition and memory, inspired by Ray Kurzweil’s How to Create a Mind. Draw a picture and watch it get recognized layer by layer, from pixels to edges, shapes, and concepts, until it activates linked memories. You can teach it new concepts from a few examples.",
     image: "/synthetic-mind.webp",
@@ -28,6 +30,7 @@ export const projects = [
   },
   {
     title: "Electronic retina",
+    symbol: "phototransistor",
     status: "In progress",
     text: "A circuit that responds to light the way retinal cells do, comparing each point with its surroundings. A one-row Arduino version passed its tests in Tinkercad, and a six-pixel analog version works in LTspice. The next version, a 16-pixel PCB, is designed but not yet built.",
     part: "Simulation and testing, with AI-assisted circuit design",
@@ -38,6 +41,7 @@ export const projects = [
   },
   {
     title: "Roacheration",
+    symbol: "amplifier",
     status: "Fall 2026",
     text: "A version of the game Operation played with a cockroach leg. Players aim the leg with a joystick, then flex their bicep to make it contract over the right target. Built by a team for Penn’s bioengineering design lab (BE 3090). In 20 validation trials, the servo responded correctly to the joystick every time.",
     image: "/roacheration.webp",
@@ -47,6 +51,7 @@ export const projects = [
   },
   {
     title: "Octopus VR",
+    symbol: "eye",
     status: "Fall 2026",
     text: "A first-person game where you are an octopus. The world is gray, but you sense color through your skin, drive two tentacles with two controllers, and camouflage to hide from predators. Final project for a course on VR and perception.",
     tools: "Blender, Godot 4, WebXR, Meta Quest 3",
@@ -62,16 +67,19 @@ export const projects = [
 export const research = [
   {
     place: "LACTI lab",
+    symbol: "scanner",
     when: "Current",
     text: "Spectral CT research, including CrossView and a project on fusing medical images with machine learning.",
   },
   {
     place: "National Institutes of Health",
+    symbol: "antibody",
     when: "BESIP summer program",
     text: "Summer research in the joint Lutas–Cheloha labs at NIDDK, mentored by Andrew Lutas and Ross Cheloha.",
   },
   {
     place: "National Institute of Standards and Technology",
+    symbol: "chamber",
     when: "SURF, summer 2025",
     text: "Internship in Csilla Szabo-Foster’s group in the Radiation Physics Division.",
   },

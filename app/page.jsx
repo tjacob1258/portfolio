@@ -1,6 +1,7 @@
 import Retina from "./Retina";
 import Board from "./Board";
 import Motion from "./Motion";
+import Symbol from "./Symbol";
 import { me, projects, research } from "../content";
 
 const links = [
@@ -30,9 +31,12 @@ export default function Home() {
           <h2 id="projects">Projects</h2>
           {projects.map((p) => (
             <article className="project" key={p.title}>
-              <div>
-                <h3>{p.title}</h3>
-                <p className="status">{p.status}</p>
+              <div className="head">
+                <div>
+                  <h3>{p.title}</h3>
+                  <p className="status">{p.status}</p>
+                </div>
+                <Symbol name={p.symbol} />
               </div>
               <div className="body">
                 <p className="text">{p.text}</p>
@@ -57,6 +61,7 @@ export default function Home() {
           <div className="research">
             {research.map((r) => (
               <article key={r.place}>
+                <Symbol name={r.symbol} />
                 <h3>{r.place}</h3>
                 <p className="status">{r.when}</p>
                 <p>{r.text}</p>
