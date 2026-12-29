@@ -10,7 +10,8 @@ export const me = {
   email: "tarunj@engineering.upenn.edu",
   github: "https://github.com/tjacob1258",
   linkedin: "https://www.linkedin.com/in/tarunjacob1/",
-  resume: "", // put resume.pdf in /public, then write "/resume.pdf"
+  cv: "/Tarun_Jacob_CV.pdf", // the file is in /public
+  site: "https://tarun-jacob.vercel.app", // used for link previews
 };
 
 // symbol: a line drawing from app/Symbol.jsx

@@ -28,5 +28,6 @@ Every later push updates the site.
 - `lib/spike.js`: the neuron model behind the section lines
 - `app/icon.svg`, `favicon.ico`, `apple-icon.png`: the browser tab and home screen icons
 - `app/Symbol.jsx`: the EE and BE line drawings
+- `app/opengraph-image.png`: the picture shown when the site is shared as a link
 - `app/globals.css`: colors, type, and layout
-- `public/`: put project photos and `resume.pdf` here
+- `public/`: project pictures and your CV

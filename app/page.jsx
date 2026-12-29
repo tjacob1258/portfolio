@@ -8,7 +8,7 @@ const links = [
   [me.email && `mailto:${me.email}`, me.email],
   [me.github, "GitHub"],
   [me.linkedin, "LinkedIn"],
-  [me.resume, "Resume"],
+  [me.cv, "CV"],
 ].filter(([href]) => href);
 
 export default function Home() {
