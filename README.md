@@ -25,5 +25,7 @@ Every later push updates the site.
 - `lib/retina.js`: the center-surround model in the header
 - `lib/board.js`: the clickable PCB and its circuit model
 - `lib/motion.js`: picture animations on scroll
+- `lib/spike.js`: the neuron model behind the section lines
+- `app/icon.svg`: the browser tab icon
 - `app/globals.css`: colors, type, and layout
 - `public/`: put project photos and `resume.pdf` here
