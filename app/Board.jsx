@@ -8,7 +8,7 @@ export default function Board() {
 
   return (
     <div className="board" ref={root}>
-      <p className="board-help">Try it: click a sensor to turn its light on or off. The numbers are each pixel’s output in volts.</p>
+      <p className="board-help">Click a sensor to turn its light on or off. The numbers are the output voltages.</p>
       <div className="board-stage">
         <div className="board-card">
           <div className="board-front">
@@ -23,7 +23,7 @@ export default function Board() {
         <button type="button" data-pattern="even">Even light</button>
         <button type="button" data-flip="">Show the back</button>
       </div>
-      <p className="board-help">Yellow is above the 1.65 V resting level and blue is below it. This is an ideal simulation, not a measurement.</p>
+      <p className="board-help">Yellow is above the 1.65 V resting level, and blue is below. These numbers are from an ideal simulation.</p>
     </div>
   );
 }
