@@ -20,9 +20,9 @@ a:hover { text-decoration-thickness: 3px; }
 .wrap { width: min(100% - 2.5rem, 70rem); margin-inline: auto; }
 
 .retina { background: var(--field); color: #fff; }
-.retina canvas { display: block; width: 100%; height: clamp(15rem, 52vh, 32rem); cursor: crosshair; touch-action: pan-y; font-family: inherit; }
+.retina canvas { display: block; width: 100%; height: clamp(11rem, 30vh, 18rem); cursor: crosshair; touch-action: pan-y; font-family: inherit; }
 .retina-bar {
-  width: min(100% - 2.5rem, 70rem); margin-inline: auto; padding: 0.5rem 0 1.5rem;
+  width: min(100% - 2.5rem, 70rem); margin-inline: auto; padding: 0.25rem 0 1.25rem;
   display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: space-between; align-items: center;
 }
 .retina-bar p { max-width: 62ch; font-size: 1rem; flex: 1 1 20rem; }
@@ -126,7 +126,7 @@ h2.traced { position: relative; padding-top: 1.5rem; border-bottom-color: transp
 }
 @media (max-width: 40rem) {
   .out { font-size: 0.8125rem; }
-  .retina canvas { height: 13rem; }
+  .retina canvas { height: 9rem; }
 }
 @media (min-width: 50rem) {
   .intro { grid-template-columns: 3fr 2fr; }
